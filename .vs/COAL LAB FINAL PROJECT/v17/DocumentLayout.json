@@ -1,0 +1,325 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\coal\\COAL LAB FINAL PROJECT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod13_hud.inc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\mod13_hud.inc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod06_camera.inc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\mod06_camera.inc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod05_buffer.inc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\mod05_buffer.inc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod04_sprites.inc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\mod04_sprites.inc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod02_video.inc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\mod02_video.inc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod15_lifecycle.inc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\mod15_lifecycle.inc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\mario.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:mario.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod12_items.inc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\mod12_items.inc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod10_collision.inc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\mod10_collision.inc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod11_enemies.inc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\mod11_enemies.inc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod14_states.inc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\mod14_states.inc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\src\\data.inc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\data.inc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod09_physics.inc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\mod09_physics.inc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod08_timer.inc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\mod08_timer.inc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod07_input.inc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\mod07_input.inc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\src\\assets_gfx.inc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\assets_gfx.inc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\build.bat||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:build.bat||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\src\\constants.inc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\constants.inc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod03_map.inc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\mod03_map.inc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "mod15_lifecycle.inc",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod15_lifecycle.inc",
+              "RelativeDocumentMoniker": "src\\mod15_lifecycle.inc",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod15_lifecycle.inc",
+              "RelativeToolTip": "src\\mod15_lifecycle.inc",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAHwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-07T19:46:37.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "mod12_items.inc",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod12_items.inc",
+              "RelativeDocumentMoniker": "src\\mod12_items.inc",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod12_items.inc",
+              "RelativeToolTip": "src\\mod12_items.inc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-07T18:30:05.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "mario.asm",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\mario.asm",
+              "RelativeDocumentMoniker": "mario.asm",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\mario.asm",
+              "RelativeToolTip": "mario.asm",
+              "ViewState": "AgIAAHQBAAAAAAAAAAAAALABAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-07T17:17:08.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "mod02_video.inc",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod02_video.inc",
+              "RelativeDocumentMoniker": "src\\mod02_video.inc",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod02_video.inc",
+              "RelativeToolTip": "src\\mod02_video.inc",
+              "ViewState": "AgIAABEBAAAAAAAAAAAAADUBAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-07T17:22:23.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "mod04_sprites.inc",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod04_sprites.inc",
+              "RelativeDocumentMoniker": "src\\mod04_sprites.inc",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod04_sprites.inc",
+              "RelativeToolTip": "src\\mod04_sprites.inc",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAHkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-07T17:21:56.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "mod05_buffer.inc",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod05_buffer.inc",
+              "RelativeDocumentMoniker": "src\\mod05_buffer.inc",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod05_buffer.inc",
+              "RelativeToolTip": "src\\mod05_buffer.inc",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAIoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-07T17:22:45.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "mod06_camera.inc",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod06_camera.inc",
+              "RelativeDocumentMoniker": "src\\mod06_camera.inc",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod06_camera.inc",
+              "RelativeToolTip": "src\\mod06_camera.inc",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAEUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-07T17:20:34.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "mod13_hud.inc",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod13_hud.inc",
+              "RelativeDocumentMoniker": "src\\mod13_hud.inc",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod13_hud.inc",
+              "RelativeToolTip": "src\\mod13_hud.inc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-07T18:15:45.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "mod10_collision.inc",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod10_collision.inc",
+              "RelativeDocumentMoniker": "src\\mod10_collision.inc",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod10_collision.inc",
+              "RelativeToolTip": "src\\mod10_collision.inc",
+              "ViewState": "AgIAAGAAAAAAAAAAAADwv4oAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-07T18:02:27.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "mod11_enemies.inc",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod11_enemies.inc",
+              "RelativeDocumentMoniker": "src\\mod11_enemies.inc",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod11_enemies.inc",
+              "RelativeToolTip": "src\\mod11_enemies.inc",
+              "ViewState": "AgIAAJcAAAAAAAAAAADwvw8BAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-07T19:30:57.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "mod14_states.inc",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod14_states.inc",
+              "RelativeDocumentMoniker": "src\\mod14_states.inc",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod14_states.inc",
+              "RelativeToolTip": "src\\mod14_states.inc",
+              "ViewState": "AgIAALkAAAAAAAAAAADwv+MAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-07T19:45:33.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "mod09_physics.inc",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod09_physics.inc",
+              "RelativeDocumentMoniker": "src\\mod09_physics.inc",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod09_physics.inc",
+              "RelativeToolTip": "src\\mod09_physics.inc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-07T18:02:02.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "mod08_timer.inc",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod08_timer.inc",
+              "RelativeDocumentMoniker": "src\\mod08_timer.inc",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod08_timer.inc",
+              "RelativeToolTip": "src\\mod08_timer.inc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-07T18:01:40.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "mod07_input.inc",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod07_input.inc",
+              "RelativeDocumentMoniker": "src\\mod07_input.inc",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod07_input.inc",
+              "RelativeToolTip": "src\\mod07_input.inc",
+              "ViewState": "AgIAACoAAAAAAAAAAADwv1QAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-07T18:01:01.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "data.inc",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\data.inc",
+              "RelativeDocumentMoniker": "src\\data.inc",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\data.inc",
+              "RelativeToolTip": "src\\data.inc",
+              "ViewState": "AgIAAGYAAAAAAAAAAADwv5AAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-07T17:23:21.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "constants.inc",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\constants.inc",
+              "RelativeDocumentMoniker": "src\\constants.inc",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\constants.inc",
+              "RelativeToolTip": "src\\constants.inc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIIAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-07T17:23:48.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "mod03_map.inc",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod03_map.inc",
+              "RelativeDocumentMoniker": "src\\mod03_map.inc",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\mod03_map.inc",
+              "RelativeToolTip": "src\\mod03_map.inc",
+              "ViewState": "AgIAAEMBAAAAAAAAAADwv0oBAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-07T17:21:15.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "build.bat",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\build.bat",
+              "RelativeDocumentMoniker": "build.bat",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\build.bat",
+              "RelativeToolTip": "build.bat",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAG7SURBVDhPzZTNSxtBHEBfPGipJ\u002B2iGFBjzJqu4nda0EO99CaCeBOEQlsotCCUakMO6sWrBz8QlZaWInjxXyjtQbNKwCqYUGObRKIosfFSKTazcXsQQWZXJOqhD4aB37x5cxu4TUzTlEc3xhHwD8bBdMkH18ORyLtOrLOr23YH00XAP2BmMplbWQH/gJl34WELuweHfF5eYz91JB9dim3wz8lf9G8Rfib2\u002BH18TGQ7xnJog1T66rBtMByNkzpMc3qaxdegkc0a7Ozuk9w7kFULtsEmzYNhGHhc5VRVOPG6KzEMQb2myqoF22A4GkOIDOGtH2zHdtiIRBFC8DUYklULtsGyUoWyEgUhBF\u002BWVskaBiVKEW2tjbJqwTZYqhTT0dZKg6ZypyCfWq\u002Bbx4/aiSeTvPIPsb4Z5lc6LV\u002BDy4LnVJY76e3pxFtdxeS7j8x8mKeuxsP49Cxz7z/JOlwVvEitWk1djYeXz55Qr91HVd2yArkEI9\u002B3WA2FGJuYIqivENR1WYFcgk/7eul/8RxdX\u002BHt635GR4ZlBXIJKveK8bU0s7gwz8MHPgoL78oKnH1fb\u002BLgyPnHscdMyJP/j39Wh9oGPXeiTgAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-11-07T17:15:33.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "assets_gfx.inc",
+              "DocumentMoniker": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\assets_gfx.inc",
+              "RelativeDocumentMoniker": "src\\assets_gfx.inc",
+              "ToolTip": "C:\\coal\\COAL LAB FINAL PROJECT\\src\\assets_gfx.inc",
+              "RelativeToolTip": "src\\assets_gfx.inc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYBAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-07T17:17:55.047Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
